@@ -1,4 +1,0 @@
-iname = "Test-instance"
-itype = "c7i-flex.large"
-az = "us-east-1b"
-volume = 15

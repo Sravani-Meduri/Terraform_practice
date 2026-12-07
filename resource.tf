@@ -1,13 +1,13 @@
 resource "aws_instance" "Myinstance" {
+  for_each = var.instances
     ami = "ami-000d209a4fc9822c4"
-    instance_type = var.itype
+    instance_type = each.value.instance_type
 
     tags = {
-        Name = var.iname
+        Name = each.value.instance_name
 
     }
-    availability_zone = var.az
     root_block_device {
-      volume_size = var.volume
+      volume_size = each.value.volume
     }
     }

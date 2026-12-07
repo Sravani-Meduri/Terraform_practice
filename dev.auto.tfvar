@@ -1,4 +1,0 @@
-iname = "FLM-instance"
-itype = "t3.micro"
-az = "us-east-1a"
-volume = "10"
