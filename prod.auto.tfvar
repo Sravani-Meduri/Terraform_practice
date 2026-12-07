@@ -1,0 +1,4 @@
+iname = "Prod-instance"
+itype = "m7i-flex.large"
+az = "us-east-1c"
+volme = 20
